@@ -1,0 +1,25 @@
+name: Jimmy
+options:
+  bundleIdPrefix: com.jimmy
+  deploymentTarget:
+    macOS: "14.0"
+
+targets:
+  Jimmy:
+    type: application
+    platform: macOS
+    sources:
+      - Jimmy
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jimmy.app
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.9"
+        MACOSX_DEPLOYMENT_TARGET: "14.0"
+        INFOPLIST_FILE: Jimmy/Resources/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_HARDENED_RUNTIME: true
+        CODE_SIGN_ENTITLEMENTS: Jimmy/Resources/Jimmy.entitlements
+        CODE_SIGN_IDENTITY: "-"
+        GENERATE_INFOPLIST_FILE: false

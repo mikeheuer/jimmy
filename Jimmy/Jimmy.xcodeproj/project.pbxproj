@@ -1,0 +1,399 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		056C9495A2D33813C7F14DA3 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 986972C4203E7F804B9E040C /* DashboardView.swift */; };
+		2FB6ABC0558A8CA6E488C6CF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 72B59F9EAB39215F113F5723 /* Assets.xcassets */; };
+		400F523C214347854C40A02B /* JimAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAD9D8BE19E5533AEE6B4653 /* JimAPIClient.swift */; };
+		9DCF75178FC63B97F7831801 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F83DACFE63CA2E38D2D53734 /* AppState.swift */; };
+		AADE04339DE838E73770A9FD /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FE88A34BA565F8CCAC5CD49 /* Models.swift */; };
+		B75283B93562A37CDC813B0E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77BDF63EE2A577665AC40870 /* SettingsView.swift */; };
+		CD52A491187134E9591C6965 /* JimmyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 234962295B6FEE6C62F0690F /* JimmyApp.swift */; };
+		E329013873954CB7E86ABAF4 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F592961A6249F9E6E7A57031 /* ChatView.swift */; };
+		FB847109F5C307EF8010ACA9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 455E4C7542D538A2B3A22191 /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		024AB918A33F13B01804AC5B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		234962295B6FEE6C62F0690F /* JimmyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JimmyApp.swift; sourceTree = "<group>"; };
+		455E4C7542D538A2B3A22191 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		4FE88A34BA565F8CCAC5CD49 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		657E22A47EC05E28D24BBEA7 /* Jimmy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Jimmy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		72B59F9EAB39215F113F5723 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		77BDF63EE2A577665AC40870 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		986972C4203E7F804B9E040C /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		D29ADC6A865418210351A96F /* Jimmy.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Jimmy.entitlements; sourceTree = "<group>"; };
+		EAD9D8BE19E5533AEE6B4653 /* JimAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JimAPIClient.swift; sourceTree = "<group>"; };
+		F592961A6249F9E6E7A57031 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		F83DACFE63CA2E38D2D53734 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		085372F1CEDDFB58D3D1D76E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4FE88A34BA565F8CCAC5CD49 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1D8157E9C97C5C8340D1E820 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				77BDF63EE2A577665AC40870 /* SettingsView.swift */,
+				DC5FB1BEC12D64E0F3A1E17F /* Chat */,
+				75A509F5D373C1C03F879C11 /* Dashboard */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		5CC79073F1E76D927D8B6BBC /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				72B59F9EAB39215F113F5723 /* Assets.xcassets */,
+				024AB918A33F13B01804AC5B /* Info.plist */,
+				D29ADC6A865418210351A96F /* Jimmy.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		75A509F5D373C1C03F879C11 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				986972C4203E7F804B9E040C /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		7FD8F092771F61D43B5A1E69 = {
+			isa = PBXGroup;
+			children = (
+				A43F66EC36637416B7B55D0A /* Jimmy */,
+				85ED0356B75419021E4F82E0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		85ED0356B75419021E4F82E0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				657E22A47EC05E28D24BBEA7 /* Jimmy.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A43F66EC36637416B7B55D0A /* Jimmy */ = {
+			isa = PBXGroup;
+			children = (
+				F83DACFE63CA2E38D2D53734 /* AppState.swift */,
+				455E4C7542D538A2B3A22191 /* ContentView.swift */,
+				234962295B6FEE6C62F0690F /* JimmyApp.swift */,
+				085372F1CEDDFB58D3D1D76E /* Models */,
+				5CC79073F1E76D927D8B6BBC /* Resources */,
+				C69CE091DF66949039F2AF93 /* Services */,
+				1D8157E9C97C5C8340D1E820 /* Views */,
+			);
+			path = Jimmy;
+			sourceTree = "<group>";
+		};
+		C69CE091DF66949039F2AF93 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				EAD9D8BE19E5533AEE6B4653 /* JimAPIClient.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		DC5FB1BEC12D64E0F3A1E17F /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+				F592961A6249F9E6E7A57031 /* ChatView.swift */,
+			);
+			path = Chat;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		10D39C8344690A0297A9C4FA /* Jimmy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 42DD3D7ECE6612545CA88A20 /* Build configuration list for PBXNativeTarget "Jimmy" */;
+			buildPhases = (
+				1E62E246B9CEB73810137910 /* Sources */,
+				3B13EBBCDE44AF07B9C76662 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Jimmy;
+			packageProductDependencies = (
+			);
+			productName = Jimmy;
+			productReference = 657E22A47EC05E28D24BBEA7 /* Jimmy.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EA944BF290488E21378C747B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2640;
+			};
+			buildConfigurationList = D12E25DC065BB149EBFEDB44 /* Build configuration list for PBXProject "Jimmy" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7FD8F092771F61D43B5A1E69;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 85ED0356B75419021E4F82E0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				10D39C8344690A0297A9C4FA /* Jimmy */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3B13EBBCDE44AF07B9C76662 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2FB6ABC0558A8CA6E488C6CF /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1E62E246B9CEB73810137910 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9DCF75178FC63B97F7831801 /* AppState.swift in Sources */,
+				E329013873954CB7E86ABAF4 /* ChatView.swift in Sources */,
+				FB847109F5C307EF8010ACA9 /* ContentView.swift in Sources */,
+				056C9495A2D33813C7F14DA3 /* DashboardView.swift in Sources */,
+				400F523C214347854C40A02B /* JimAPIClient.swift in Sources */,
+				CD52A491187134E9591C6965 /* JimmyApp.swift in Sources */,
+				AADE04339DE838E73770A9FD /* Models.swift in Sources */,
+				B75283B93562A37CDC813B0E /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		14211A76D8A26185FCD78626 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Jimmy/Resources/Jimmy.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				"DEVELOPMENT_TEAM[sdk=macosx*]" = 4C6Q7Y49X6;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Jimmy/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mikeheuer.jimmy.app;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		8AED37E7CCAA73A585481CAF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Jimmy/Resources/Jimmy.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				"DEVELOPMENT_TEAM[sdk=macosx*]" = 4C6Q7Y49X6;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Jimmy/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mikeheuer.jimmy.app;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		EE1E520F9B31D9A336ED7F06 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		FCC7C7BB3E78E6B1E42FF844 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		42DD3D7ECE6612545CA88A20 /* Build configuration list for PBXNativeTarget "Jimmy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8AED37E7CCAA73A585481CAF /* Debug */,
+				14211A76D8A26185FCD78626 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D12E25DC065BB149EBFEDB44 /* Build configuration list for PBXProject "Jimmy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FCC7C7BB3E78E6B1E42FF844 /* Debug */,
+				EE1E520F9B31D9A336ED7F06 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EA944BF290488E21378C747B /* Project object */;
+}
